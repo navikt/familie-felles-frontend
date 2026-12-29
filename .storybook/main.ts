@@ -13,8 +13,6 @@ const storybookConfig: StorybookConfig = {
         'storybook-css-modules',
     ],
     typescript: {
-        check: true,
-        checkOptions: {},
         reactDocgen: 'react-docgen-typescript',
         reactDocgenTypescriptOptions: {
             shouldExtractLiteralValuesFromEnum: true,

@@ -34,7 +34,7 @@
         "@types/express": "5.0.6",
         "@types/express-session": "1.19.0",
         "@types/passport": "1.0.17",
-        "connect-redis": "10.0.0",
+        "connect-redis": "11.0.0",
         "cookie-parser": "1.4.7",
         "express": "5.3.0",
         "express-session": "1.19.0",
