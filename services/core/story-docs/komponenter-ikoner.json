@@ -1,0 +1,45 @@
+{
+  "components": {
+    "komponenter-ikoner": {
+      "id": "komponenter-ikoner",
+      "name": "FamilieIkonVelger",
+      "path": "./packages/familie-ikoner/ikoner.stories.tsx",
+      "import": "import { FamilieIkonVelger } from '@navikt/familie-ikoner';",
+      "stories": {
+        "komponenter-ikoner--familievelger-story": {
+          "id": "komponenter-ikoner--familievelger-story",
+          "name": "Familievelger Story",
+          "snippet": "const FamilievelgerStory = () => {\n    return (\n        <>\n            <FamilieIkonVelger alder={30} kjønn={kjønnType.UKJENT} />\n            <FamilieIkonVelger alder={30} kjønn={kjønnType.KVINNE} />\n            <FamilieIkonVelger alder={3} kjønn={kjønnType.KVINNE} />\n            <FamilieIkonVelger alder={30} kjønn={kjønnType.MANN} />\n            <FamilieIkonVelger alder={3} kjønn={kjønnType.MANN} />\n        </>\n    );\n};",
+          "template": [
+            "const FamilievelgerStory = () => {\n    return (\n        <>\n            <FamilieIkonVelger",
+            {
+              "kind": "attr",
+              "arg": "alder",
+              "text": " alder={30}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "kjønn",
+              "text": " kjønn={kjønnType.UKJENT}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "alder",
+                "kjønn"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n            <FamilieIkonVelger alder={30} kjønn={kjønnType.KVINNE} />\n            <FamilieIkonVelger alder={3} kjønn={kjønnType.KVINNE} />\n            <FamilieIkonVelger alder={30} kjønn={kjønnType.MANN} />\n            <FamilieIkonVelger alder={3} kjønn={kjønnType.MANN} />\n        </>\n    );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

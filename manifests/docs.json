@@ -1,0 +1,23 @@
+{
+  "v": 1,
+  "docs": {
+    "backend-server-saksbehandling--docs": {
+      "id": "backend-server-saksbehandling--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/backend-server-saksbehandling--docs.json#/components/backend-server-saksbehandling--docs/docs/backend-server-saksbehandling--docs"
+      },
+      "title": "Backend/Server saksbehandling",
+      "summary": "# Familie backend Node.js backend med express for familie frontend apper. Setter opp en ex..."
+    },
+    "providers-http--docs": {
+      "id": "providers-http--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/providers-http--docs.json#/components/providers-http--docs/docs/providers-http--docs"
+      },
+      "title": "providers/http",
+      "summary": "# Familie http provider Http provider for familie for henting av data. Bruker konseptet re..."
+    }
+  }
+}

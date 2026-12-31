@@ -1,0 +1,18 @@
+{
+  "components": {
+    "backend-server-saksbehandling--docs": {
+      "id": "backend-server-saksbehandling--docs",
+      "name": "backend-server-saksbehandling--docs",
+      "docs": {
+        "backend-server-saksbehandling--docs": {
+          "id": "backend-server-saksbehandling--docs",
+          "name": "Docs",
+          "path": "./packages/familie-backend/server.mdx",
+          "title": "Backend/Server saksbehandling",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\n\n<Meta title=\"Backend/Server saksbehandling\" />\n\n# Familie backend\n\nNode.js backend med express for familie frontend apper.\nSetter opp en express app med azure autentisering og logging.\nKan konfigureres til å bruke redis gjennom egen konfigurasjon.\n\n```ts\nimport type { NextFunction, type Request, type Response } from 'express';\nimport { createProxyMiddleware } from 'http-proxy-middleware';\nimport familieBackend, {\n    ensureAuthenticated,\n    getOnBehalfOfAccessToken,\n    type IApi,\n    type IAppConfig,\n    type ISessionKonfigurasjon,\n} from '@navikt/familie-backend';\n\nconst sessionKonfigurasjon: ISessionKonfigurasjon = {\n    cookieSecret: '<cookie-secret>',\n    navn: 'familie-session',\n    redisUrl: undefined, // Redis-host for standalone Redis\n    redisFullUrl: undefined, // Full Redis-URL; brukes i stedet for redisUrl hvis satt\n    redisBrukernavn: undefined, // Redis-brukernavn, ved behov\n    redisPassord: undefined, // Redis-passord, ved behov\n    secureCookie: true,\n    sessionMaxAgeSekunder: 8 * 60 * 60,\n};\n\nconst appConfig: IAppConfig = {\n    discoveryUrl: '<Azure OIDC discovery URL>',\n    clientId: '<application-client-id>',\n    clientSecret: '<application-client-secret>',\n    redirectUri: '<application-callback-URL>',\n    logoutRedirectUri: '<URL to redirect to after logout>',\n    sessionSecret: '<session-secret>',\n};\n\nconst { app, router, azureAuthConfig } = await familieBackend(sessionKonfigurasjon, undefined, appConfig);\napp.use(router);\n\nconst backendApi: IApi = {\n    clientId: '<backend-api-client-id>',\n    scopes: ['api://<backend-api-client-id>/.default'],\n};\n\nconst leggTilBackendToken = async (req: Request, _res: Response, next: NextFunction) => {\n    try {\n        const accessToken = await getOnBehalfOfAccessToken(azureAuthConfig, req, backendApi);\n        req.headers.authorization = `Bearer ${accessToken}`;\n        next();\n    } catch (error) {\n        next(error);\n    }\n};\n\napp.use(\n    '/api',\n    ensureAuthenticated(azureAuthConfig, false),\n    leggTilBackendToken,\n    createProxyMiddleware({\n        target: 'https://<backend-api-host>',\n        changeOrigin: true,\n    }),\n);\n```\n\n`cookieSecret`, `navn` og `secureCookie` er påkrevde. `sessionMaxAgeSekunder` er valgfri. Dersom verken `redisUrl` eller `redisFullUrl` er satt, lagres sesjonene i minnet; bruk Redis når sesjoner skal deles mellom flere appinstanser.\n\nProxy-eksempelet bruker `http-proxy-middleware`, som må installeres som en avhengighet i konsumentappen (`npm install http-proxy-middleware`). `ensureAuthenticated` sender brukere uten gyldig innlogging til login, token-middleware henter et On-Behalf-Of-token for API-et og setter det som Bearer-token før forespørselen videresendes. Bytt ut klient-ID, scope og target med verdiene for API-et deres; API-et må være konfigurert til å godta scopet.\n",
+          "summary": "# Familie backend Node.js backend med express for familie frontend apper. Setter opp en ex..."
+        }
+      }
+    }
+  }
+}

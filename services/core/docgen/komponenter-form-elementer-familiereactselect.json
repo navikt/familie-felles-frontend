@@ -1,0 +1,17 @@
+{
+  "components": {
+    "komponenter-form-elementer-familiereactselect": {
+      "id": "komponenter-form-elementer-familiereactselect",
+      "path": "./packages/familie-form-elements/src/familie-react-select/familie-react-select.stories.tsx",
+      "name": "FamilieReactSelect",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "FamilieReactSelect",
+        "exportName": "FamilieReactSelect",
+        "filePath": "packages/familie-form-elements/src/familie-react-select/FamilieReactSelect.tsx",
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

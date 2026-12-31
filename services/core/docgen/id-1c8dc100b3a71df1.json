@@ -1,0 +1,600 @@
+{
+  "components": {
+    "komponenter-form-elementer-janeispørsmål": {
+      "id": "komponenter-form-elementer-janeispørsmål",
+      "path": "./packages/familie-form-elements/src/ja-nei-spørsmål/jaNeiSpørsmål.stories.tsx",
+      "name": "JaNeiSpørsmål",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "JaNeiSpørsmål",
+        "exportName": "JaNeiSpørsmål",
+        "filePath": "packages/familie-form-elements/src/ja-nei-spørsmål/JaNeiSpørsmål.tsx",
+        "props": {
+          "error": {
+            "name": "error",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Error message.",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormFieldProps",
+              "fileName": "node_modules/@navikt/ds-react/esm/form/useFormField.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "FormFieldProps",
+                "fileName": "node_modules/@navikt/ds-react/esm/form/useFormField.d.ts"
+              }
+            ]
+          },
+          "errorId": {
+            "name": "errorId",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Override internal errorId.",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormFieldProps",
+              "fileName": "node_modules/@navikt/ds-react/esm/form/useFormField.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "FormFieldProps",
+                "fileName": "node_modules/@navikt/ds-react/esm/form/useFormField.d.ts"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"medium\" | \"small\"",
+              "value": [
+                {
+                  "value": "\"medium\""
+                },
+                {
+                  "value": "\"small\""
+                }
+              ]
+            },
+            "description": "Changes font-size, padding and gaps.",
+            "defaultValue": {
+              "value": "\"medium\""
+            },
+            "parent": {
+              "name": "FormFieldProps",
+              "fileName": "node_modules/@navikt/ds-react/esm/form/useFormField.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "FormFieldProps",
+                "fileName": "node_modules/@navikt/ds-react/esm/form/useFormField.d.ts"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "**Avoid using if possible for accessibility purposes**.\n\nDisables element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormFieldProps",
+              "fileName": "node_modules/@navikt/ds-react/esm/form/useFormField.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "FormFieldProps",
+                "fileName": "node_modules/@navikt/ds-react/esm/form/useFormField.d.ts"
+              }
+            ]
+          },
+          "description": {
+            "name": "description",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Adds a description to extend the labeling.",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormFieldProps",
+              "fileName": "node_modules/@navikt/ds-react/esm/form/useFormField.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "FormFieldProps",
+                "fileName": "node_modules/@navikt/ds-react/esm/form/useFormField.d.ts"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Override internal id.",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormFieldProps",
+              "fileName": "node_modules/@navikt/ds-react/esm/form/useFormField.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "FormFieldProps",
+                "fileName": "node_modules/@navikt/ds-react/esm/form/useFormField.d.ts"
+              }
+            ]
+          },
+          "readOnly": {
+            "name": "readOnly",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Read-only state.",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormFieldProps",
+              "fileName": "node_modules/@navikt/ds-react/esm/form/useFormField.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "FormFieldProps",
+                "fileName": "node_modules/@navikt/ds-react/esm/form/useFormField.d.ts"
+              }
+            ]
+          },
+          "legend": {
+            "name": "legend",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Fieldset legend.",
+            "defaultValue": null,
+            "parent": {
+              "name": "FieldsetProps",
+              "fileName": "node_modules/@navikt/ds-react/esm/form/fieldset/Fieldset.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "FieldsetProps",
+                "fileName": "node_modules/@navikt/ds-react/esm/form/fieldset/Fieldset.d.ts"
+              }
+            ]
+          },
+          "hideLegend": {
+            "name": "hideLegend",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If enabled, shows the legend and description for screen readers only.",
+            "defaultValue": null,
+            "parent": {
+              "name": "FieldsetProps",
+              "fileName": "node_modules/@navikt/ds-react/esm/form/fieldset/Fieldset.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "FieldsetProps",
+                "fileName": "node_modules/@navikt/ds-react/esm/form/fieldset/Fieldset.d.ts"
+              }
+            ]
+          },
+          "name": {
+            "name": "name",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Override internal name",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadioGroupProps",
+              "fileName": "node_modules/@navikt/ds-react/esm/form/radio/RadioGroup.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "RadioGroupProps",
+                "fileName": "node_modules/@navikt/ds-react/esm/form/radio/RadioGroup.d.ts"
+              }
+            ]
+          },
+          "defaultValue": {
+            "name": "defaultValue",
+            "required": false,
+            "type": {
+              "name": "any"
+            },
+            "description": "Default checked Radio",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadioGroupProps",
+              "fileName": "node_modules/@navikt/ds-react/esm/form/radio/RadioGroup.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "RadioGroupProps",
+                "fileName": "node_modules/@navikt/ds-react/esm/form/radio/RadioGroup.d.ts"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "any"
+            },
+            "description": "Controlled state for Radio",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadioGroupProps",
+              "fileName": "node_modules/@navikt/ds-react/esm/form/radio/RadioGroup.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "RadioGroupProps",
+                "fileName": "node_modules/@navikt/ds-react/esm/form/radio/RadioGroup.d.ts"
+              }
+            ]
+          },
+          "required": {
+            "name": "required",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Tells Fieldset if group is required",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadioGroupProps",
+              "fileName": "node_modules/@navikt/ds-react/esm/form/radio/RadioGroup.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "RadioGroupProps",
+                "fileName": "node_modules/@navikt/ds-react/esm/form/radio/RadioGroup.d.ts"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": true,
+            "type": {
+              "name": "(value: ESvar) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "JaNeiSpørsmålProps",
+              "fileName": "packages/familie-form-elements/src/ja-nei-spørsmål/JaNeiSpørsmål.tsx"
+            },
+            "declarations": [
+              {
+                "name": "JaNeiSpørsmålProps",
+                "fileName": "packages/familie-form-elements/src/ja-nei-spørsmål/JaNeiSpørsmål.tsx"
+              }
+            ]
+          },
+          "labelTekstForRadios": {
+            "name": "labelTekstForRadios",
+            "required": true,
+            "type": {
+              "name": "LabelTekstForJaNei"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "JaNeiSpørsmålProps",
+              "fileName": "packages/familie-form-elements/src/ja-nei-spørsmål/JaNeiSpørsmål.tsx"
+            },
+            "declarations": [
+              {
+                "name": "JaNeiSpørsmålProps",
+                "fileName": "packages/familie-form-elements/src/ja-nei-spørsmål/JaNeiSpørsmål.tsx"
+              }
+            ]
+          },
+          "initiellVerdi": {
+            "name": "initiellVerdi",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "ESvar.JA | ESvar.NEI | ESvar.VET_IKKE | null",
+              "value": [
+                {
+                  "value": "\"JA\""
+                },
+                {
+                  "value": "\"NEI\""
+                },
+                {
+                  "value": "\"VET_IKKE\""
+                },
+                {
+                  "value": "null"
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "JaNeiSpørsmålProps",
+              "fileName": "packages/familie-form-elements/src/ja-nei-spørsmål/JaNeiSpørsmål.tsx"
+            },
+            "declarations": [
+              {
+                "name": "JaNeiSpørsmålProps",
+                "fileName": "packages/familie-form-elements/src/ja-nei-spørsmål/JaNeiSpørsmål.tsx"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "node_modules/@navikt/ds-react/esm/types/theme.d.ts",
+            "types": [
+              "HTMLAttributes"
+            ],
+            "count": 1
+          },
+          {
+            "fileName": "node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "AriaAttributes",
+              "HTMLAttributes",
+              "Attributes",
+              "FieldsetHTMLAttributes",
+              "RefAttributes"
+            ],
+            "count": 253
+          }
+        ]
+      },
+      "argTypes": {
+        "error": {
+          "name": "error",
+          "description": "Error message.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "errorId": {
+          "name": "errorId",
+          "description": "Override internal errorId.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "Changes font-size, padding and gaps.",
+          "type": {
+            "required": false,
+            "raw": "\"medium\" | \"small\"",
+            "name": "enum",
+            "value": [
+              "medium",
+              "small"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"medium\" | \"small\""
+            },
+            "defaultValue": {
+              "summary": "\"medium\""
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "**Avoid using if possible for accessibility purposes**.\n\nDisables element.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "description": {
+          "name": "description",
+          "description": "Adds a description to extend the labeling.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "Override internal id.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "readOnly": {
+          "name": "readOnly",
+          "description": "Read-only state.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "legend": {
+          "name": "legend",
+          "description": "Fieldset legend.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "hideLegend": {
+          "name": "hideLegend",
+          "description": "If enabled, shows the legend and description for screen readers only.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "name": {
+          "name": "name",
+          "description": "Override internal name",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "defaultValue": {
+          "name": "defaultValue",
+          "description": "Default checked Radio",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "any"
+          },
+          "table": {
+            "type": {
+              "summary": "any"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "Controlled state for Radio",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "any"
+          },
+          "table": {
+            "type": {
+              "summary": "any"
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "description": "Tells Fieldset if group is required",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(value: ESvar) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: ESvar) => void"
+            }
+          }
+        },
+        "labelTekstForRadios": {
+          "name": "labelTekstForRadios",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "LabelTekstForJaNei"
+          },
+          "table": {
+            "type": {
+              "summary": "LabelTekstForJaNei"
+            }
+          }
+        },
+        "initiellVerdi": {
+          "name": "initiellVerdi",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "ESvar.JA | ESvar.NEI | ESvar.VET_IKKE | null",
+            "name": "enum",
+            "value": [
+              "JA",
+              "NEI",
+              "VET_IKKE",
+              null
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"JA\" | \"NEI\" | \"VET_IKKE\" | null"
+            }
+          }
+        }
+      }
+    }
+  }
+}

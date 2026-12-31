@@ -1,0 +1,392 @@
+{
+  "components": {
+    "komponenter-tidslinje": {
+      "id": "komponenter-tidslinje",
+      "path": "./packages/familie-tidslinje/TidslinjeMedIkon.stories.tsx",
+      "name": "Tidslinje",
+      "description": "Viser perioder i en tidslinje.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Tidslinje",
+        "exportName": "Tidslinje",
+        "filePath": "packages/familie-tidslinje/src/index.ts",
+        "props": {
+          "rader": {
+            "name": "rader",
+            "required": true,
+            "type": {
+              "name": "Periode[][]",
+              "element": {
+                "name": "Periode[]",
+                "element": {
+                  "name": "Periode"
+                }
+              }
+            },
+            "description": "Perioder som rendres på tidslinjen. Rendres som 'button' dersom 'onSelectPeriode' er satt, ellers som en 'div'.\nHver liste av `Periode`-objekter representerer en egen rad i tidslinjen.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TidslinjeProps",
+              "fileName": "packages/familie-tidslinje/src/components/tidslinje/Tidslinje.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TidslinjeProps",
+                "fileName": "packages/familie-tidslinje/src/components/tidslinje/Tidslinje.tsx"
+              }
+            ]
+          },
+          "startDato": {
+            "name": "startDato",
+            "required": false,
+            "type": {
+              "name": "Date"
+            },
+            "description": "Bestemmer startpunktet for tidslinjen. Defaulter til tidligste dato blandt alle perioder i tidslinjen.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TidslinjeProps",
+              "fileName": "packages/familie-tidslinje/src/components/tidslinje/Tidslinje.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TidslinjeProps",
+                "fileName": "packages/familie-tidslinje/src/components/tidslinje/Tidslinje.tsx"
+              }
+            ]
+          },
+          "sluttDato": {
+            "name": "sluttDato",
+            "required": false,
+            "type": {
+              "name": "Date"
+            },
+            "description": "Bestemmer sluttpunktet for tidslinjen. Defaulter til seneste dato blandt alle perioder i tidslinjen.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TidslinjeProps",
+              "fileName": "packages/familie-tidslinje/src/components/tidslinje/Tidslinje.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TidslinjeProps",
+                "fileName": "packages/familie-tidslinje/src/components/tidslinje/Tidslinje.tsx"
+              }
+            ]
+          },
+          "onSelectPeriode": {
+            "name": "onSelectPeriode",
+            "required": false,
+            "type": {
+              "name": "(periode: Periode) => void"
+            },
+            "description": "Handling som skal skje når en bruker klikker på/interagerer med en periodeknapp.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TidslinjeProps",
+              "fileName": "packages/familie-tidslinje/src/components/tidslinje/Tidslinje.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TidslinjeProps",
+                "fileName": "packages/familie-tidslinje/src/components/tidslinje/Tidslinje.tsx"
+              }
+            ]
+          },
+          "aktivtUtsnitt": {
+            "name": "aktivtUtsnitt",
+            "required": false,
+            "type": {
+              "name": "EnkelPeriode"
+            },
+            "description": "Utsnittet av tidslinjen som skal markeres som aktivt.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TidslinjeProps",
+              "fileName": "packages/familie-tidslinje/src/components/tidslinje/Tidslinje.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TidslinjeProps",
+                "fileName": "packages/familie-tidslinje/src/components/tidslinje/Tidslinje.tsx"
+              }
+            ]
+          },
+          "aktivRad": {
+            "name": "aktivRad",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Raden som skal markeres som aktiv.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TidslinjeProps",
+              "fileName": "packages/familie-tidslinje/src/components/tidslinje/Tidslinje.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TidslinjeProps",
+                "fileName": "packages/familie-tidslinje/src/components/tidslinje/Tidslinje.tsx"
+              }
+            ]
+          },
+          "retning": {
+            "name": "retning",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"stigende\" | \"synkende\"",
+              "value": [
+                {
+                  "value": "\"stigende\""
+                },
+                {
+                  "value": "\"synkende\""
+                }
+              ]
+            },
+            "description": "Retningen periodene sorteres på. Default er 'stigende', hvor tidligste periode da vil rendres til venstre i\ntidslinjen og seneste periode vil rendres til høyre.",
+            "defaultValue": {
+              "value": "'stigende'"
+            },
+            "parent": {
+              "name": "TidslinjeProps",
+              "fileName": "packages/familie-tidslinje/src/components/tidslinje/Tidslinje.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TidslinjeProps",
+                "fileName": "packages/familie-tidslinje/src/components/tidslinje/Tidslinje.tsx"
+              }
+            ]
+          },
+          "etikettRender": {
+            "name": "etikettRender",
+            "required": false,
+            "type": {
+              "name": "(etikett: AxisLabel) => ReactNode"
+            },
+            "description": "Funksjon som tar en etikett og returnerer det som skal rendres.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TidslinjeProps",
+              "fileName": "packages/familie-tidslinje/src/components/tidslinje/Tidslinje.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TidslinjeProps",
+                "fileName": "packages/familie-tidslinje/src/components/tidslinje/Tidslinje.tsx"
+              }
+            ]
+          },
+          "pins": {
+            "name": "pins",
+            "required": false,
+            "type": {
+              "name": "Pin[]",
+              "element": {
+                "name": "Pin"
+              }
+            },
+            "description": "Markeringer for enkeltdager på tidslinjen.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TidslinjeProps",
+              "fileName": "packages/familie-tidslinje/src/components/tidslinje/Tidslinje.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TidslinjeProps",
+                "fileName": "packages/familie-tidslinje/src/components/tidslinje/Tidslinje.tsx"
+              }
+            ]
+          },
+          "kompakt": {
+            "name": "kompakt",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Bruke kompakt style, med smalere stolper og uten margin.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "TidslinjeProps",
+              "fileName": "packages/familie-tidslinje/src/components/tidslinje/Tidslinje.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TidslinjeProps",
+                "fileName": "packages/familie-tidslinje/src/components/tidslinje/Tidslinje.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "rader": {
+          "name": "rader",
+          "description": "Perioder som rendres på tidslinjen. Rendres som 'button' dersom 'onSelectPeriode' er satt, ellers som en 'div'.\nHver liste av `Periode`-objekter representerer en egen rad i tidslinjen.",
+          "type": {
+            "required": true,
+            "raw": "Periode[][]",
+            "name": "array",
+            "value": {
+              "raw": "Periode[]",
+              "name": "array",
+              "value": {
+                "name": "other",
+                "value": "Periode"
+              }
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "Periode[][]"
+            }
+          }
+        },
+        "startDato": {
+          "name": "startDato",
+          "description": "Bestemmer startpunktet for tidslinjen. Defaulter til tidligste dato blandt alle perioder i tidslinjen.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Date"
+          },
+          "table": {
+            "type": {
+              "summary": "Date"
+            }
+          }
+        },
+        "sluttDato": {
+          "name": "sluttDato",
+          "description": "Bestemmer sluttpunktet for tidslinjen. Defaulter til seneste dato blandt alle perioder i tidslinjen.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Date"
+          },
+          "table": {
+            "type": {
+              "summary": "Date"
+            }
+          }
+        },
+        "onSelectPeriode": {
+          "name": "onSelectPeriode",
+          "description": "Handling som skal skje når en bruker klikker på/interagerer med en periodeknapp.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(periode: Periode) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(periode: Periode) => void"
+            }
+          }
+        },
+        "aktivtUtsnitt": {
+          "name": "aktivtUtsnitt",
+          "description": "Utsnittet av tidslinjen som skal markeres som aktivt.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "EnkelPeriode"
+          },
+          "table": {
+            "type": {
+              "summary": "EnkelPeriode"
+            }
+          }
+        },
+        "aktivRad": {
+          "name": "aktivRad",
+          "description": "Raden som skal markeres som aktiv.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "retning": {
+          "name": "retning",
+          "description": "Retningen periodene sorteres på. Default er 'stigende', hvor tidligste periode da vil rendres til venstre i\ntidslinjen og seneste periode vil rendres til høyre.",
+          "type": {
+            "required": false,
+            "raw": "\"stigende\" | \"synkende\"",
+            "name": "enum",
+            "value": [
+              "stigende",
+              "synkende"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"stigende\" | \"synkende\""
+            },
+            "defaultValue": {
+              "summary": "'stigende'"
+            }
+          }
+        },
+        "etikettRender": {
+          "name": "etikettRender",
+          "description": "Funksjon som tar en etikett og returnerer det som skal rendres.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(etikett: AxisLabel) => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "(etikett: AxisLabel) => ReactNode"
+            }
+          }
+        },
+        "pins": {
+          "name": "pins",
+          "description": "Markeringer for enkeltdager på tidslinjen.",
+          "type": {
+            "required": false,
+            "raw": "Pin[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "Pin"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "Pin[]"
+            }
+          }
+        },
+        "kompakt": {
+          "name": "kompakt",
+          "description": "Bruke kompakt style, med smalere stolper og uten margin.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        }
+      }
+    }
+  }
+}

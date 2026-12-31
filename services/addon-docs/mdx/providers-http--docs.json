@@ -1,0 +1,18 @@
+{
+  "components": {
+    "providers-http--docs": {
+      "id": "providers-http--docs",
+      "name": "providers-http--docs",
+      "docs": {
+        "providers-http--docs": {
+          "id": "providers-http--docs",
+          "name": "Docs",
+          "path": "./packages/familie-http/familie-http.mdx",
+          "title": "providers/http",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\n\n<Meta title=\"providers/http\" />\n\n# Familie http provider\n\nHttp provider for familie for henting av data. Bruker konseptet ressurs. Se @navikt/familie-typer, ressurs for mer informasjon.\n\nSett opp provideren rundt appen din.\nVed 401 fra backend kalles sett autentisert for å sette state til false.\n\n```js\nconst App: React.FC = ({ children }) => {\n    return (\n        <HttpProvider settAutentisert={settAutentisert}>\n            <AppContentProvider>{children}</AppContentProvider>\n        </HttpProvider>\n    );\n};\n```\n\nI barn komponentene kan man bruke hooken slik:\n\n```js\nconst { request, systemetLaster } = useHttp();\n\n/**\n * Første type bestemmer data i request-objektet.\n * Andre type bestemmer returtype i ressurs.\n *\n * Funksjonen tar inn et objekt (FamilieRequestConfig) som er basert på axios sitt request-objekt.\n * I tillegg har vi påvirkerSystemLaster som oppdaterer state i hooken.\n * Sett denne dersom man ønsker systemet i en gitt tilstand når kallet kjøres.\n */\nrequest<void, string>({\n    url: '/version',\n    method: 'GET',\n    påvirkerSystemLaster: true\n}).then((versjon: Ressurs<string>) => {\n    // Håndter returverdi.\n})\n```\n",
+          "summary": "# Familie http provider Http provider for familie for henting av data. Bruker konseptet re..."
+        }
+      }
+    }
+  }
+}

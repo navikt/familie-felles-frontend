@@ -1,0 +1,53 @@
+{
+  "components": {
+    "komponenter-form-elementer-janeispørsmål": {
+      "id": "komponenter-form-elementer-janeispørsmål",
+      "name": "JaNeiSpørsmål",
+      "path": "./packages/familie-form-elements/src/ja-nei-spørsmål/jaNeiSpørsmål.stories.tsx",
+      "import": "import { Box } from '@navikt/ds-react';\nimport { JaNeiSpørsmål } from '@navikt/familie-form-elements';",
+      "stories": {
+        "komponenter-form-elementer-janeispørsmål--familie-ja-nei-spørsmål-story": {
+          "id": "komponenter-form-elementer-janeispørsmål--familie-ja-nei-spørsmål-story",
+          "name": "Familie Ja Nei Spørsmål Story",
+          "snippet": "const FamilieJaNeiSpørsmålStory = () => {\n    return (\n        <>\n            <Box\n              width={`${bredde.toString(10)}%`}\n              marginBlock={'space-0 space-48'}\n              bredde={100}\n            >\n                <JaNeiSpørsmål\n                    legend={'Har du det bra?'}\n                    labelTekstForRadios={{ ja: 'Ja', nei: 'Nei' }}\n                    name={'person.hardudetbra'}\n                    onChange={value => {\n                        alert(value === ESvar.NEI ? 'So sad' : 'Yayy, hurra!');\n                    }}\n                    initiellVerdi={null}\n                />\n            </Box>\n            <Box width={`${bredde.toString(10)}%`} marginBlock={'space-0 space-48'}>\n                <JaNeiSpørsmål\n                    onChange={() => {\n                        alert('feil');\n                    }}\n                    legend={'Denne har feilmelding'}\n                    name={'felt.medfeil'}\n                    labelTekstForRadios={{ ja: 'Yes sir', nei: 'Nåneidu' }}\n                    error={'Dette var ikke bra'}\n                    initiellVerdi={null}\n                />\n            </Box>\n            <Box width={`${bredde.toString(10)}%`} marginBlock={'space-0 space-48'}>\n                <JaNeiSpørsmål\n                    labelTekstForRadios={{ ja: 'Ja', nei: 'Nei', vetikke: 'Vet ikke' }}\n                    legend={'Har du det bra? Her kan du også svare vet ikke'}\n                    name={'person.hardudetbra'}\n                    onChange={value => {\n                        alert(value !== ESvar.NEI ? 'Yayy, hurra!' : 'So sad');\n                    }}\n                    initiellVerdi={null}\n                />\n            </Box>\n        </>\n    );\n};",
+          "template": [
+            "const FamilieJaNeiSpørsmålStory = () => {\n    return (\n        <>\n            <Box",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n              width={`${bredde.toString(10)}%`}",
+              "space": "\n              "
+            },
+            {
+              "kind": "attr",
+              "arg": "marginBlock",
+              "text": "\n              marginBlock={'space-0 space-48'}",
+              "space": "\n              "
+            },
+            {
+              "kind": "attr",
+              "arg": "bredde",
+              "text": "\n              bredde={100}",
+              "space": "\n              "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "marginBlock",
+                "bredde",
+                "children"
+              ],
+              "separator": "\n              ",
+              "text": "",
+              "space": "\n              "
+            },
+            "\n            >\n                <JaNeiSpørsmål\n                    legend={'Har du det bra?'}\n                    labelTekstForRadios={{ ja: 'Ja', nei: 'Nei' }}\n                    name={'person.hardudetbra'}\n                    onChange={value => {\n                        alert(value === ESvar.NEI ? 'So sad' : 'Yayy, hurra!');\n                    }}\n                    initiellVerdi={null}\n                />\n            </Box>\n            <Box width={`${bredde.toString(10)}%`} marginBlock={'space-0 space-48'}>\n                <JaNeiSpørsmål\n                    onChange={() => {\n                        alert('feil');\n                    }}\n                    legend={'Denne har feilmelding'}\n                    name={'felt.medfeil'}\n                    labelTekstForRadios={{ ja: 'Yes sir', nei: 'Nåneidu' }}\n                    error={'Dette var ikke bra'}\n                    initiellVerdi={null}\n                />\n            </Box>\n            <Box width={`${bredde.toString(10)}%`} marginBlock={'space-0 space-48'}>\n                <JaNeiSpørsmål\n                    labelTekstForRadios={{ ja: 'Ja', nei: 'Nei', vetikke: 'Vet ikke' }}\n                    legend={'Har du det bra? Her kan du også svare vet ikke'}\n                    name={'person.hardudetbra'}\n                    onChange={value => {\n                        alert(value !== ESvar.NEI ? 'Yayy, hurra!' : 'So sad');\n                    }}\n                    initiellVerdi={null}\n                />\n            </Box>\n        </>\n    );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

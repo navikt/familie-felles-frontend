@@ -1,0 +1,82 @@
+{
+  "components": {
+    "komponenter-header": {
+      "id": "komponenter-header",
+      "name": "Header",
+      "path": "./packages/familie-header/header.stories.tsx",
+      "import": "import { BodyShort, Detail } from '@navikt/ds-react';\nimport { Header, Søk } from '@navikt/familie-header';\nimport { LenkeType } from './src';",
+      "stories": {
+        "komponenter-header--header-og-søk": {
+          "id": "komponenter-header--header-og-søk",
+          "name": "Header Og Søk",
+          "snippet": "const HeaderOgSøk = () => {\n    const [søkeresultat, settSøkeresultat] = useState<Ressurs<ISøkeresultat[]>>(byggTomRessurs());\n    const [valgtResultat, settValgtResultat] = useState<ISøkeresultat | undefined>(undefined);\n    const søk = (personIdent: string): void => {\n        if (!personIdent) {\n            settSøkeresultat(byggTomRessurs());\n        } else {\n            settSøkeresultat(byggHenterRessurs());\n            setTimeout(() => {\n                if (idnr(personIdent).status === 'valid') {\n                    const resultat: ISøkeresultat[] | undefined = søkeResultater[personIdent];\n                    settSøkeresultat(\n                        byggDataRessurs<ISøkeresultat[]>(\n                            resultat !== undefined ? resultat : søkeResultater[defaultIdent],\n                        ),\n                    );\n                } else {\n                    settSøkeresultat(byggFunksjonellFeilRessurs('Ugyldig fødsels- eller d-nummer (11 siffer)'));\n                }\n            }, 1000);\n        }\n    };\n\n    return (\n        <div className={'headerstory'}>\n            <Header\n                tittel=\"tittel\"\n                brukerinfo={{\n                    navn: 'Navn på saksbehandler',\n                    enhet: 'Enhet',\n                }}\n                brukerPopoverDetail={<PopoverDetail />}\n                brukerPopoverItems={[popover]}\n                tittelHref=\"#\"\n                eksterneLenker={[\n                    { name: 'NRK', href: 'https://www.nrk.no', type: LenkeType.EKSTERN },\n                    {\n                        name: 'Intern side med onClick',\n                        onSelect: () => {\n                            // tslint:disable-next-line:no-console\n                            console.log('intern lenke med klikk');\n                        },\n                        type: LenkeType.INTERN,\n                    },\n                    { name: 'NAV forside', href: 'https://www.nav.no', type: LenkeType.INTERN },\n                    { name: 'Google', href: 'https://www.google.com', type: LenkeType.EKSTERN },\n                    {\n                        name: 'Ekstern side med onClick',\n                        onSelect: () => {\n                            // tslint:disable-next-line:no-console\n                            console.log('intern lenke med klikk');\n                        },\n                        type: LenkeType.EKSTERN,\n                    },\n                    {\n                        name: 'Verktøyside 1',\n                        href: 'https://www.verktøy.no',\n                        type: LenkeType.ARBEIDSVERKTØY,\n                    },\n                    {\n                        name: 'Verktøyside 2',\n                        href: 'https://www.verktøy.no',\n                        type: LenkeType.ARBEIDSVERKTØY,\n                    },\n                ]}\n                tittelOnClick={() => {\n                    alert('du trykket på tittelen');\n                }}\n            >\n                <Søk\n                    label={'Søk. Tast inn fødselsnummer eller d-nummer, 11 siffer'}\n                    placeholder={'Søk. Placeholder'}\n                    søk={søk}\n                    nullstillSøkeresultater={() => settSøkeresultat(byggTomRessurs)}\n                    søkeresultater={søkeresultat}\n                    søkeresultatOnClick={x => {\n                        settValgtResultat(x);\n                        // tslint:disable-next-line:no-console\n                        console.log('Du har klikket på et av resultatene', x);\n                    }}\n                />\n            </Header>\n\n            <div>\n                <BodyShort>Valgt resultat: </BodyShort>\n                <BodyShort>\n                    {valgtResultat ? `${valgtResultat.ident} - ${valgtResultat.navn}` : 'Ingen valgt'}\n                </BodyShort>\n            </div>\n        </div>\n    );\n};",
+          "template": [
+            "const HeaderOgSøk = () => {\n    const [søkeresultat, settSøkeresultat] = useState<Ressurs<ISøkeresultat[]>>(byggTomRessurs());\n    const [valgtResultat, settValgtResultat] = useState<ISøkeresultat | undefined>(undefined);\n    const søk = (personIdent: string): void => {\n        if (!personIdent) {\n            settSøkeresultat(byggTomRessurs());\n        } else {\n            settSøkeresultat(byggHenterRessurs());\n            setTimeout(() => {\n                if (idnr(personIdent).status === 'valid') {\n                    const resultat: ISøkeresultat[] | undefined = søkeResultater[personIdent];\n                    settSøkeresultat(\n                        byggDataRessurs<ISøkeresultat[]>(\n                            resultat !== undefined ? resultat : søkeResultater[defaultIdent],\n                        ),\n                    );\n                } else {\n                    settSøkeresultat(byggFunksjonellFeilRessurs('Ugyldig fødsels- eller d-nummer (11 siffer)'));\n                }\n            }, 1000);\n        }\n    };\n\n    return (\n        <div className={'headerstory'}>\n            <Header",
+            {
+              "kind": "attr",
+              "arg": "tittel",
+              "text": "\n                tittel=\"tittel\"",
+              "space": "\n                "
+            },
+            {
+              "kind": "attr",
+              "arg": "brukerinfo",
+              "text": "\n                brukerinfo={{\n                    navn: 'Navn på saksbehandler',\n                    enhet: 'Enhet',\n                }}",
+              "space": "\n                "
+            },
+            {
+              "kind": "attr",
+              "arg": "brukerPopoverDetail",
+              "text": "\n                brukerPopoverDetail={<PopoverDetail />}",
+              "space": "\n                "
+            },
+            {
+              "kind": "attr",
+              "arg": "brukerPopoverItems",
+              "text": "\n                brukerPopoverItems={[popover]}",
+              "space": "\n                "
+            },
+            {
+              "kind": "attr",
+              "arg": "tittelHref",
+              "text": "\n                tittelHref=\"#\"",
+              "space": "\n                "
+            },
+            {
+              "kind": "attr",
+              "arg": "eksterneLenker",
+              "text": "\n                eksterneLenker={[\n                    { name: 'NRK', href: 'https://www.nrk.no', type: LenkeType.EKSTERN },\n                    {\n                        name: 'Intern side med onClick',\n                        onSelect: () => {\n                            // tslint:disable-next-line:no-console\n                            console.log('intern lenke med klikk');\n                        },\n                        type: LenkeType.INTERN,\n                    },\n                    { name: 'NAV forside', href: 'https://www.nav.no', type: LenkeType.INTERN },\n                    { name: 'Google', href: 'https://www.google.com', type: LenkeType.EKSTERN },\n                    {\n                        name: 'Ekstern side med onClick',\n                        onSelect: () => {\n                            // tslint:disable-next-line:no-console\n                            console.log('intern lenke med klikk');\n                        },\n                        type: LenkeType.EKSTERN,\n                    },\n                    {\n                        name: 'Verktøyside 1',\n                        href: 'https://www.verktøy.no',\n                        type: LenkeType.ARBEIDSVERKTØY,\n                    },\n                    {\n                        name: 'Verktøyside 2',\n                        href: 'https://www.verktøy.no',\n                        type: LenkeType.ARBEIDSVERKTØY,\n                    },\n                ]}",
+              "space": "\n                "
+            },
+            {
+              "kind": "attr",
+              "arg": "tittelOnClick",
+              "text": "\n                tittelOnClick={() => {\n                    alert('du trykket på tittelen');\n                }}",
+              "space": "\n                "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tittel",
+                "brukerinfo",
+                "brukerPopoverDetail",
+                "brukerPopoverItems",
+                "tittelHref",
+                "eksterneLenker",
+                "tittelOnClick",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n            >\n                <Søk\n                    label={'Søk. Tast inn fødselsnummer eller d-nummer, 11 siffer'}\n                    placeholder={'Søk. Placeholder'}\n                    søk={søk}\n                    nullstillSøkeresultater={() => settSøkeresultat(byggTomRessurs)}\n                    søkeresultater={søkeresultat}\n                    søkeresultatOnClick={x => {\n                        settValgtResultat(x);\n                        // tslint:disable-next-line:no-console\n                        console.log('Du har klikket på et av resultatene', x);\n                    }}\n                />\n            </Header>\n\n            <div>\n                <BodyShort>Valgt resultat: </BodyShort>\n                <BodyShort>\n                    {valgtResultat ? `${valgtResultat.ident} - ${valgtResultat.navn}` : 'Ingen valgt'}\n                </BodyShort>\n            </div>\n        </div>\n    );\n};"
+          ],
+          "warning": "Incomplete snippet: `popover` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

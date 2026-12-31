@@ -1,0 +1,94 @@
+{
+  "components": {
+    "komponenter-form-elementer-familiereactselect": {
+      "id": "komponenter-form-elementer-familiereactselect",
+      "name": "FamilieReactSelect",
+      "path": "./packages/familie-form-elements/src/familie-react-select/familie-react-select.stories.tsx",
+      "import": "import { FamilieReactSelect } from '@navikt/familie-form-elements';\nimport { Switch } from '@navikt/ds-react';",
+      "stories": {
+        "komponenter-form-elementer-familiereactselect--familie-react-select-story": {
+          "id": "komponenter-form-elementer-familiereactselect--familie-react-select-story",
+          "name": "Familie React Select Story",
+          "snippet": "const FamilieReactSelectStory = () => {\n    const [land, settLand] = useState<ISelectOption[]>([]);\n    const [lesevisning, settLesevisning] = useState(false);\n    const [multi, settMulti] = useState(true);\n    const [creatable, settCreatable] = useState(true);\n    const [feil, settFeil] = useState(false);\n\n    return (\n        <>\n            <div className={'story-elements switch-gruppe'}>\n                <Switch checked={lesevisning} onClick={() => settLesevisning(!lesevisning)}>\n                    Lesevisning\n                </Switch>\n                <Switch checked={feil} onClick={() => settFeil(!feil)}>\n                    Feil\n                </Switch>\n                <Switch checked={multi} onClick={() => settMulti(!multi)}>\n                    Multiselect\n                </Switch>\n                <Switch checked={creatable} onClick={() => settCreatable(!creatable)}>\n                    Creatable\n                </Switch>\n            </div>\n            <div className={'story-elements'}>\n                <FamilieReactSelect\n                    label={'Land'}\n                    placeholder={'Velg land'}\n                    feil={feil ? 'Denne har feil' : undefined}\n                    erLesevisning={lesevisning}\n                    value={land}\n                    onChange={(valgteOptions: ISelectOption[]) => {\n                        settLand(valgteOptions === null ? [] : (valgteOptions as ISelectOption[]));\n                    }}\n                    isMulti={multi}\n                    creatable={creatable}\n                    options={options}\n                />\n            </div>\n        </>\n    );\n};",
+          "template": [
+            "const FamilieReactSelectStory = () => {\n    const [land, settLand] = useState<ISelectOption[]>([]);\n    const [lesevisning, settLesevisning] = useState(false);\n    const [multi, settMulti] = useState(true);\n    const [creatable, settCreatable] = useState(true);\n    const [feil, settFeil] = useState(false);\n\n    return (\n        <>\n            <div className={'story-elements switch-gruppe'}>\n                <Switch checked={lesevisning} onClick={() => settLesevisning(!lesevisning)}>\n                    Lesevisning\n                </Switch>\n                <Switch checked={feil} onClick={() => settFeil(!feil)}>\n                    Feil\n                </Switch>\n                <Switch checked={multi} onClick={() => settMulti(!multi)}>\n                    Multiselect\n                </Switch>\n                <Switch checked={creatable} onClick={() => settCreatable(!creatable)}>\n                    Creatable\n                </Switch>\n            </div>\n            <div className={'story-elements'}>\n                <FamilieReactSelect",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n                    label={'Land'}",
+              "space": "\n                    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n                    placeholder={'Velg land'}",
+              "space": "\n                    "
+            },
+            {
+              "kind": "attr",
+              "arg": "feil",
+              "text": "\n                    feil={feil ? 'Denne har feil' : undefined}",
+              "space": "\n                    "
+            },
+            {
+              "kind": "attr",
+              "arg": "erLesevisning",
+              "text": "\n                    erLesevisning={lesevisning}",
+              "space": "\n                    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n                    value={land}",
+              "space": "\n                    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n                    onChange={(valgteOptions: ISelectOption[]) => {\n                        settLand(valgteOptions === null ? [] : (valgteOptions as ISelectOption[]));\n                    }}",
+              "space": "\n                    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isMulti",
+              "text": "\n                    isMulti={multi}",
+              "space": "\n                    "
+            },
+            {
+              "kind": "attr",
+              "arg": "creatable",
+              "text": "\n                    creatable={creatable}",
+              "space": "\n                    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n                    options={options}",
+              "space": "\n                    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "placeholder",
+                "feil",
+                "erLesevisning",
+                "value",
+                "onChange",
+                "isMulti",
+                "creatable",
+                "options"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n                />\n            </div>\n        </>\n    );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

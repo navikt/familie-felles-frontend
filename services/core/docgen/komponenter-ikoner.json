@@ -1,0 +1,207 @@
+{
+  "components": {
+    "komponenter-ikoner": {
+      "id": "komponenter-ikoner",
+      "path": "./packages/familie-ikoner/ikoner.stories.tsx",
+      "name": "FamilieIkonVelger",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "FamilieIkonVelger",
+        "exportName": "FamilieIkonVelger",
+        "filePath": "packages/familie-ikoner/src/index.ts",
+        "props": {
+          "alder": {
+            "name": "alder",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "IProps",
+              "fileName": "packages/familie-ikoner/src/familie/FamilieIkonVelger.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IProps",
+                "fileName": "packages/familie-ikoner/src/familie/FamilieIkonVelger.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "IProps",
+              "fileName": "packages/familie-ikoner/src/familie/FamilieIkonVelger.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IProps",
+                "fileName": "packages/familie-ikoner/src/familie/FamilieIkonVelger.tsx"
+              }
+            ]
+          },
+          "kjønn": {
+            "name": "kjønn",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "kjønnType.KVINNE | kjønnType.MANN | kjønnType.UKJENT",
+              "value": [
+                {
+                  "value": "\"KVINNE\""
+                },
+                {
+                  "value": "\"MANN\""
+                },
+                {
+                  "value": "\"UKJENT\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "IProps",
+              "fileName": "packages/familie-ikoner/src/familie/FamilieIkonVelger.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IProps",
+                "fileName": "packages/familie-ikoner/src/familie/FamilieIkonVelger.tsx"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "32"
+            },
+            "parent": {
+              "name": "IProps",
+              "fileName": "packages/familie-ikoner/src/familie/FamilieIkonVelger.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IProps",
+                "fileName": "packages/familie-ikoner/src/familie/FamilieIkonVelger.tsx"
+              }
+            ]
+          },
+          "height": {
+            "name": "height",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "32"
+            },
+            "parent": {
+              "name": "IProps",
+              "fileName": "packages/familie-ikoner/src/familie/FamilieIkonVelger.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IProps",
+                "fileName": "packages/familie-ikoner/src/familie/FamilieIkonVelger.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "alder": {
+          "name": "alder",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "kjønn": {
+          "name": "kjønn",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "kjønnType.KVINNE | kjønnType.MANN | kjønnType.UKJENT",
+            "name": "enum",
+            "value": [
+              "KVINNE",
+              "MANN",
+              "UKJENT"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"KVINNE\" | \"MANN\" | \"UKJENT\""
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "32"
+            }
+          }
+        },
+        "height": {
+          "name": "height",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "32"
+            }
+          }
+        }
+      }
+    }
+  }
+}

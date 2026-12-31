@@ -1,0 +1,70 @@
+{
+  "v": 1,
+  "components": {
+    "komponenter-form-elementer-familiereactselect": {
+      "id": "komponenter-form-elementer-familiereactselect",
+      "name": "FamilieReactSelect",
+      "docgen": {
+        "$ref": "../services/core/docgen/komponenter-form-elementer-familiereactselect.json#/components/komponenter-form-elementer-familiereactselect"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/komponenter-form-elementer-familiereactselect.json#/components/komponenter-form-elementer-familiereactselect"
+      }
+    },
+    "komponenter-form-elementer-janeispørsmål": {
+      "id": "komponenter-form-elementer-janeispørsmål",
+      "name": "JaNeiSpørsmål",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-1c8dc100b3a71df1.json#/components/komponenter-form-elementer-janeispørsmål"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-1c8dc100b3a71df1.json#/components/komponenter-form-elementer-janeispørsmål"
+      }
+    },
+    "komponenter-header": {
+      "id": "komponenter-header",
+      "name": "Header",
+      "docgen": {
+        "$ref": "../services/core/docgen/komponenter-header.json#/components/komponenter-header"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/komponenter-header.json#/components/komponenter-header"
+      }
+    },
+    "komponenter-ikoner": {
+      "id": "komponenter-ikoner",
+      "name": "FamilieIkonVelger",
+      "docgen": {
+        "$ref": "../services/core/docgen/komponenter-ikoner.json#/components/komponenter-ikoner"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/komponenter-ikoner.json#/components/komponenter-ikoner"
+      }
+    },
+    "hooks-skjema": {
+      "id": "hooks-skjema",
+      "name": "skjema",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-skjema.json#/components/hooks-skjema"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-skjema.json#/components/hooks-skjema"
+      }
+    },
+    "komponenter-tidslinje": {
+      "id": "komponenter-tidslinje",
+      "name": "Tidslinje",
+      "description": "Viser perioder i en tidslinje.",
+      "docgen": {
+        "$ref": "../services/core/docgen/komponenter-tidslinje.json#/components/komponenter-tidslinje"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/komponenter-tidslinje.json#/components/komponenter-tidslinje"
+      }
+    }
+  },
+  "meta": {
+    "docgen": "react-component-meta",
+    "durationMs": 0
+  }
+}

@@ -1,0 +1,337 @@
+{
+  "components": {
+    "komponenter-header": {
+      "id": "komponenter-header",
+      "path": "./packages/familie-header/header.stories.tsx",
+      "name": "Header",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Header",
+        "exportName": "Header",
+        "filePath": "packages/familie-header/src/index.ts",
+        "props": {
+          "tittel": {
+            "name": "tittel",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeaderProps",
+              "fileName": "packages/familie-header/src/header/Header.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HeaderProps",
+                "fileName": "packages/familie-header/src/header/Header.tsx"
+              }
+            ]
+          },
+          "brukerinfo": {
+            "name": "brukerinfo",
+            "required": true,
+            "type": {
+              "name": "Brukerinfo"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeaderProps",
+              "fileName": "packages/familie-header/src/header/Header.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HeaderProps",
+                "fileName": "packages/familie-header/src/header/Header.tsx"
+              }
+            ]
+          },
+          "tittelHref": {
+            "name": "tittelHref",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'/'"
+            },
+            "parent": {
+              "name": "HeaderProps",
+              "fileName": "packages/familie-header/src/header/Header.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HeaderProps",
+                "fileName": "packages/familie-header/src/header/Header.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode[] | ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeaderProps",
+              "fileName": "packages/familie-header/src/header/Header.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HeaderProps",
+                "fileName": "packages/familie-header/src/header/Header.tsx"
+              }
+            ]
+          },
+          "brukerPopoverDetail": {
+            "name": "brukerPopoverDetail",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeaderProps",
+              "fileName": "packages/familie-header/src/header/Header.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HeaderProps",
+                "fileName": "packages/familie-header/src/header/Header.tsx"
+              }
+            ]
+          },
+          "brukerPopoverItems": {
+            "name": "brukerPopoverItems",
+            "required": false,
+            "type": {
+              "name": "PopoverItem[]",
+              "element": {
+                "name": "PopoverItem"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeaderProps",
+              "fileName": "packages/familie-header/src/header/Header.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HeaderProps",
+                "fileName": "packages/familie-header/src/header/Header.tsx"
+              }
+            ]
+          },
+          "eksterneLenker": {
+            "name": "eksterneLenker",
+            "required": true,
+            "type": {
+              "name": "PopoverItem[]",
+              "element": {
+                "name": "PopoverItem"
+              }
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "[]"
+            },
+            "parent": {
+              "name": "HeaderProps",
+              "fileName": "packages/familie-header/src/header/Header.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HeaderProps",
+                "fileName": "packages/familie-header/src/header/Header.tsx"
+              }
+            ]
+          },
+          "tittelOnClick": {
+            "name": "tittelOnClick",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeaderProps",
+              "fileName": "packages/familie-header/src/header/Header.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HeaderProps",
+                "fileName": "packages/familie-header/src/header/Header.tsx"
+              }
+            ]
+          },
+          "erDev": {
+            "name": "erDev",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeaderProps",
+              "fileName": "packages/familie-header/src/header/Header.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HeaderProps",
+                "fileName": "packages/familie-header/src/header/Header.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "tittel": {
+          "name": "tittel",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "brukerinfo": {
+          "name": "brukerinfo",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "Brukerinfo"
+          },
+          "table": {
+            "type": {
+              "summary": "Brukerinfo"
+            }
+          }
+        },
+        "tittelHref": {
+          "name": "tittelHref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'/'"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode[] | ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode[] | ReactNode"
+            }
+          }
+        },
+        "brukerPopoverDetail": {
+          "name": "brukerPopoverDetail",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "brukerPopoverItems": {
+          "name": "brukerPopoverItems",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "PopoverItem[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "PopoverItem"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "PopoverItem[]"
+            }
+          }
+        },
+        "eksterneLenker": {
+          "name": "eksterneLenker",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "PopoverItem[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "PopoverItem"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "PopoverItem[]"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            }
+          }
+        },
+        "tittelOnClick": {
+          "name": "tittelOnClick",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "erDev": {
+          "name": "erDev",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}
